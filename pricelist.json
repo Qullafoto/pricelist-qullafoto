@@ -1,0 +1,84 @@
+{
+ "versi": 2,
+ "catatan": "Sumber tunggal harga Qullafoto. Format baris: [kategori, nama paket, harga, isi, qr(opsional: angka = harga add-on QR khusus paket ini, \"-\" = sembunyikan add-on QR)]. Ubah file ini lalu simpan; form booking dan pricelist ikut berubah.",
+ "paket": [
+  [
+   "Akad Nikah",
+   "File Only",
+   1000000,
+   "5 Hours, Unlimited Shot, 1 Costum, Edited File, Link GoogleDrive Lifetime"
+  ],
+  [
+   "Akad Nikah",
+   "File & Print",
+   1300000,
+   "5 Hours, Unlimited Shot, 1 Costum, Album Magnetic, 40 Print 5R Photo, 3 Print 8RJ Photo, Edited File, Link GoogleDrive Lifetime"
+  ],
+  [
+   "Akad Nikah",
+   "File & Print + Cinematic Video",
+   3000000,
+   "6 Hours, Unlimited Shot, 1 Costum, Album Magnetic, 60 Print 5R Photo, 5 Print 8RJ Photo, Cinematic Video, Edited File, Link GoogleDrive Lifetime"
+  ],
+  [
+   "Resepsi",
+   "File Only + Scan QR",
+   2000000,
+   "QR Scan Photo, Unlimited Shot, 1 or 2 Costum, Edited File, Link GoogleDrive Lifetime",
+   "-"
+  ],
+  [
+   "Resepsi",
+   "File & Print (2 Album)",
+   2200000,
+   "Unlimited Shot, 1 or 2 Costum, 2 Album Magnetic, 80 Print 5R Photo, 4 Print 8RJ Photo, Edited File, Link GoogleDrive Lifetime"
+  ],
+  [
+   "Resepsi",
+   "File & Print (3 Album)",
+   2500000,
+   "Unlimited Shot, 2 Costum, 3 Album Magnetic, 120 Print 5R Photo, 5 Print 8RJ Photo, Edited File, Link GoogleDrive Lifetime",
+   500000
+  ],
+  [
+   "Akad + Resepsi (1 Day)",
+   "File & Print",
+   2800000,
+   "Unlimited Shot, Max 3 Costum, 3 Album Magnetic, 120 Print 5R Photo, 5 Print 8RJ Photo, Edited File, Link GoogleDrive Lifetime",
+   500000
+  ],
+  [
+   "Akad + Resepsi (2 Day)",
+   "File & Print",
+   3600000,
+   "Free QR Scan Photo, Unlimited Shot, Max 3 Costum, 3 Album Magnetic, 120 Print 5R Photo, 5 Print 8RJ Photo, Edited File, Link GoogleDrive Lifetime",
+   0
+  ],
+  [
+   "Photoshoot",
+   "File Only",
+   650000,
+   "Unlimited Shot, 1 Costum, Edited File on GDrive, Link GDrive Lifetime",
+   "-"
+  ],
+  [
+   "Photoshoot",
+   "File + Print",
+   1000000,
+   "Unlimited Shot, 1 Album Magnetic, 40 Foto Print 5R, 3 Foto Print 8RJ, Link GDrive Lifetime",
+   "-"
+  ],
+  [
+   "Tambahan",
+   "Scan QR Photo",
+   700000,
+   ""
+  ],
+  [
+   "Tambahan",
+   "Video Cinematic",
+   1500000,
+   ""
+  ]
+ ]
+}
