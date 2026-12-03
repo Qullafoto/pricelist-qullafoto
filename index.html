@@ -336,7 +336,8 @@ G("gmMap").onclick=()=>window.open("https://www.google.com/maps","_blank","noope
 G("gmGeo").onclick=()=>{const m=G("gmMsg");m.textContent="Mencari lokasi…";
  if(!navigator.geolocation){m.textContent="Perangkat tidak mendukung lokasi. Pilih lokasi lewat Google Maps.";return}
  navigator.geolocation.getCurrentPosition(p=>{G("gm").value="https://www.google.com/maps?q="+p.coords.latitude.toFixed(6)+","+p.coords.longitude.toFixed(6);m.textContent="Lokasi ditemukan ✓ Link sudah terisi dan akan ikut di pesan WhatsApp."},()=>{m.textContent="Lokasi tidak bisa diakses. Pilih lokasi lewat Google Maps lalu tempel linknya."},{enableHighAccuracy:true,timeout:12000})};
-window.openBooking=(i,s)=>{const x=PK[i];if(!x)return;G("je").value=x[0];upd({target:G("je")});G("pk").value=i;upd({target:G("pk")});
+const FORM_URL="https://qullafoto-form.vercel.app/";
+window.openBooking=(i,s)=>{const x=PK[i];if(!x)return;if(FORM_URL){location.href=FORM_URL+"?je="+encodeURIComponent(x[0])+"&pk="+encodeURIComponent(x[1])+"&h="+(s.h||0)+"&v="+(s.v?1:0)+"&q="+(s.q?1:0);return}G("je").value=x[0];upd({target:G("je")});G("pk").value=i;upd({target:G("pk")});
  document.querySelectorAll("#ak input").forEach(c=>{if(c.dataset.n==="Video Cinematic")c.checked=!!s.v;else if(/QR/i.test(c.dataset.n)&&+c.dataset.p>0)c.checked=!!s.q});
  G("du").value=s.h?s.h*100000:"";G("ad").value=s.a||"";upd();show();try{history.pushState({bk:1},"")}catch(e){}};
 G("bkx").onclick=()=>{if(history.state&&history.state.bk){try{history.back();return}catch(e){}}hide()};
